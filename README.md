@@ -332,3 +332,67 @@ Here, n represents the total number of nodes in the logical expressions.
 This lab demonstrates the implementation of the Unification Algorithm using Python. It explains how logical expressions are compared recursively and how suitable substitutions are generated.
 
 The program demonstrates both successful and failed unification cases and helps understand how AI uses unification for logical reasoning in First-Order Logic.
+
+## AI Lab – Week 8
+
+### 1. Crime Detection Using First Order Logic (Forward Chaining)
+
+Forward Chaining is an inference technique used in Artificial Intelligence to derive new facts from existing knowledge. It starts with the available facts and applies inference rules repeatedly until the required goal is achieved.
+
+In this program, a knowledge base is created using First Order Logic statements. The given problem states that Robert is an American citizen who sold missiles to Country A, which is an enemy of America. Since missiles are weapons and enemies are considered hostile, the program applies the crime rule to prove that Robert is a criminal.
+
+The program displays each iteration, the rules applied, and the new facts generated until the final conclusion is reached.
+
+### AI Concepts Used
+
+- **First Order Logic (FOL):** Represents facts and relationships using predicates and variables.
+- **Knowledge Base:** Stores facts and inference rules.
+- **Forward Chaining:** Derives new facts from existing facts using inference rules.
+- **Modus Ponens:** Applies rules to known facts to generate conclusions.
+
+### Conclusion
+
+This lab demonstrates First Order Logic and Forward Chaining by creating a knowledge base and proving that Robert is a criminal through step-by-step inference.
+
+---
+
+### 2. Proving John Likes Peanuts Using Resolution
+
+Resolution is a theorem-proving technique used in Artificial Intelligence to prove a conclusion through contradiction. It involves converting First Order Logic statements into Conjunctive Normal Form (CNF), negating the goal, and applying resolution rules to derive an empty clause.
+
+In this program, a knowledge base is created using statements about John, Anil, Harry, and different food items. It is given that John likes all kinds of food, Anil eats peanuts and is alive, and anything eaten by someone who is not killed is considered food.
+
+The program converts the given statements into clauses and applies unification and resolution step by step. By deriving a contradiction (empty clause), it proves that John likes peanuts.
+
+### AI Concepts Used
+
+- **First Order Logic (FOL):** Represents knowledge using predicates and logical expressions.
+- **Conjunctive Normal Form (CNF):** Converts logical statements into a standard clause format.
+- **Unification:** Matches variables with constants to resolve clauses.
+- **Resolution:** Uses complementary literals to derive new clauses.
+- **Proof by Contradiction:** Proves a conclusion by deriving an empty clause.
+
+### Conclusion
+
+This lab demonstrates Resolution in First Order Logic by converting statements into CNF and applying unification and resolution rules to prove that John likes peanuts.
+
+---
+### 3. Alpha-Beta Pruning Algorithm
+
+Alpha-Beta Pruning is an optimization technique used in adversarial search to reduce the number of nodes evaluated in a game tree. It is an improved version of the Minimax algorithm that avoids exploring branches that cannot influence the final decision.
+
+In this program, a game tree is created with MAX and MIN nodes and different utility values at the leaf nodes. The algorithm evaluates the tree from left to right and maintains two values: Alpha (the best value for MAX) and Beta (the best value for MIN).
+
+Whenever Alpha becomes greater than or equal to Beta, the remaining branches are pruned without further exploration. The program displays the root node value, optimal path, Alpha and Beta values, and the pruned branches.
+
+### AI Concepts Used
+
+- **Adversarial Search:** Searches for the best move in a competitive environment.
+- **Game Tree:** Represents possible states and moves in a game.
+- **Minimax Algorithm:** Finds the optimal decision assuming both players play intelligently.
+- **Alpha-Beta Pruning:** Reduces unnecessary node evaluations using Alpha and Beta values.
+- **MAX and MIN Nodes:** Represent the two competing players.
+
+### Conclusion
+
+This lab demonstrates the Alpha-Beta Pruning algorithm by evaluating a game tree, finding the optimal path and root node value, and identifying branches that can be pruned to improve search efficiency.
